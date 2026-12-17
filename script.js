@@ -55,7 +55,7 @@
 */
 const messages = [
     "Are you sure?",
-    "pakka Rashi ??",
+    "pakka ??",
     "sachmein pakka ?",
     "Pookie please...",
     "Moti ek baar soch toh lee",
